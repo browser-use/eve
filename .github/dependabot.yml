@@ -29,3 +29,6 @@ updates:
       actions-minor-patch:
         applies-to: version-updates
         update-types: [minor, patch]
+      actions-security:
+        applies-to: security-updates
+        patterns: ["*"]
